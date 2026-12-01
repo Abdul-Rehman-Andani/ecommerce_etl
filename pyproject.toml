@@ -1,0 +1,15 @@
+[project]
+name = "ecommerce-etl"
+version = "0.1.0"
+description = "Ecommerce ETL pipeline using Apache Airflow and AWS Glue"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    "apache-airflow==3.3.2",
+    "apache-airflow-providers-amazon==9.37.0",
+    "faker>=40.40.0",
+    "pandas>=3.0.6",
+    "psycopg2>=2.9.13",
+    "pyarrow>=25.0.1",
+]
